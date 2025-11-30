@@ -1,4 +1,4 @@
-# GENSYN-NODE-RUN-GUIDE-BY-NTEK-NEW- 💖💖
+# GENSYN-RL-SWARM-NODE-RUN-GUIDE-BY-ASHVIN 💖💖
 
 ## 📦 Prerequisites  (SHORT COMMAND)  
 
@@ -480,5 +480,3 @@ class SwarmGameManager(BaseGameManager, DefaultGameManagerMixin):
 
 
 ## 🚀 You're Done!
-
-## JOIN TELEGRAM CHANNAL : https://t.me/ntekearning2
